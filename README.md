@@ -1,112 +1,50 @@
-<h1 align="left">Hey 👋 What's up?</h1>
+<h1 align="left">Hey 👋 I'm Mohammad Almestrah</h1>
 
-###
+**Full-stack developer from Beirut, Lebanon.**
 
-<p align="left">My name is MOHAMMAD ALMESTRAH and I'm a Software Developer from Lebanon.</p>
+I have three years of experience on a large retail platform, working across its desktop app, local server, web version and installer. I'm comfortable moving between Angular, React, Node.js, Laravel and .NET, and I'm used to taking a feature from the interface down to the database and the build.
 
-###
+🌐 [See my portfolio](https://zesty-sunflower-13fb7e.netlify.app)
 
-<h2 align="left">About me</h2>
+## What I'm working on
 
-###
+| Project | What it is | Built with |
+| --- | --- | --- |
+| **Toucan** | Retail suite for price labels, posters and in-store screens | Angular, Electron, Node.js, MariaDB, Laravel |
+| **Linckia Studio** | Canva app for price labels and posters with live, linked prices | React, TypeScript, Canva SDK, Node.js, ASP.NET Core |
+| **Bidarbak** | Ride-sharing app for Android, iOS and the web | Angular, Ionic, Capacitor, Laravel, Tailwind CSS |
+| **SocialFlow** | Social media planner for store networks | Next.js, React, Laravel, MySQL, Stripe |
 
-<p align="left">✨ Creating bugs since ... Well, every software developer has a bug story or two, right? It's a rite of passage in our field.<br><br>📚 I'm currently learning a diverse range of skills. I'm delving into the fascinating world of artificial intelligence (AI) while also honing my abilities in web and app development. AI offers the potential to create intelligent and adaptive software, while web and app development allows me to bring user-friendly digital experiences to life. These skills open up opportunities to work on cutting-edge AI projects and build engaging websites and apps that make a meaningful impact. 🤖🌐📱<br><br>🎯 Goals: ... My primary goal is to become a well-rounded software developer who can tackle a wide range of projects effectively. I'm also aiming to contribute to open-source projects and mentor others in the field to help foster a strong developer community.<br><br>🎲 Fun fact: ... Did you know that the first computer bug was a real insect? In 1947, Grace Hopper and her team found an actual moth inside the Harvard Mark II computer, causing it to malfunction. This is where the term "bug" for a software defect originated!<br><br>As a software developer, it's important to embrace both the challenges and the fun quirks of our field. 🖥️💡</p>
+## My skills
 
-###
+**Front end**
 
-<h2 align="left">I work with :</h2>
+<img src="https://skillicons.dev/icons?i=angular,react,nextjs,ts,js,html,css,tailwind,bootstrap" height="48" alt="Angular, React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap" />
 
-###
+**Back end**
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/npm/CB3837" height="40" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nuget/nuget-original.svg" height="40" alt="nuget logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/git/F05032" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/csharp/239120" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/oracle/F80000" height="40" alt="oracle logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=java" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/android/3DDC84" height="40" alt="android logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/c/A8B9CC" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" height="40" alt="microsoftsqlserver logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nextjs" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=jquery" height="40" alt="jquery logo"  />
-  <img width="12" />  
-  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="40" alt="tailwindcss logo"  />
-</div>
+<img src="https://skillicons.dev/icons?i=nodejs,express,laravel,php,cs,dotnet" height="48" alt="Node.js, Express, Laravel, PHP, C#, .NET" />
 
-###
+**Mobile and desktop**
 
-<h2 align="left">I code with :</h2>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg" height="48" alt="Ionic" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/capacitor/capacitor-original.svg" height="48" alt="Capacitor" /> <img src="https://skillicons.dev/icons?i=electron,androidstudio,java" height="48" alt="Electron, Android, Java" />
 
-###
+Also React Native and NSIS installers.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="40" alt="visualstudio logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=idea" height="40" alt="intellijidea logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=androidstudio" height="40" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=eclipse" height="40" alt="eclipseide logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/PyCharm-000000?logo=pycharm&logoColor=white&style=for-the-badge" height="40" alt="pycharm logo"  />
-</div>
+**Databases**
 
-###
+<img src="https://skillicons.dev/icons?i=mysql,mongodb" height="48" alt="MySQL, MongoDB" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="48" alt="SQL Server" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="48" alt="Oracle" />
 
-<h2 align="left">Contact :</h2>
+**Tools**
 
-###
+<img src="https://skillicons.dev/icons?i=git,github,jenkins,linux,vscode,visualstudio" height="48" alt="Git, GitHub, Jenkins, Linux, VS Code, Visual Studio" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" height="48" alt="Playwright" />
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/mohammad-almestrah-662392254/"  target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  /></a>
-  <a href="https://www.instagram.com/you_can_code_2000/"  target="_blank" ><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"   /></a>
-</div>
+## Experience
 
-###
+- **Web developer at Ezad**, Oct 2023 to now
+- **Web development intern at Auvia**, Sep to Oct 2023
+- **Bachelor's degree in Computer Science**, Lebanese University, 2021 to 2023
 
-<h2>Viewer's</h2>
+## Contact
 
-###
-
-<div>
-  <img src="https://profile-counter.glitch.me/mesto53/count.svg?"  />
-</div>
-
-###
+[LinkedIn](https://www.linkedin.com/in/mohammad-almestrah-662392254/) · [Instagram](https://www.instagram.com/mohammad_almestrah/) · [Portfolio](https://zesty-sunflower-13fb7e.netlify.app)
